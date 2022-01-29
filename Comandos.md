@@ -1,4 +1,3 @@
-# Comandos
 ## Introducción
 
 En la documentación de comandos encontrarás lo siguiente:
