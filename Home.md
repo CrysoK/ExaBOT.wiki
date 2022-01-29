@@ -1,1 +1,1 @@
-Welcome to the ExaBOT wiki!
+Bienvenido a la wiki de ExaBOT!
